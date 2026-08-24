@@ -1,0 +1,124 @@
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.about-container h1 {
+  font-size: 2.5rem;
+  color: #61dafb;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.about-section {
+  margin-bottom: 3rem;
+}
+
+.about-section h2 {
+  font-size: 1.8rem;
+  color: #61dafb;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #61dafb;
+  padding-bottom: 0.5rem;
+}
+
+.about-section p {
+  color: #a8b2d1;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.skill-category {
+  background-color: rgba(97, 218, 251, 0.05);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(97, 218, 251, 0.2);
+}
+
+.skill-category h3 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.skill-category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skill-category li {
+  color: #a8b2d1;
+  padding: 0.4rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.skill-category li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: #61dafb;
+  font-size: 1.2rem;
+}
+
+.education-item,
+.experience-item {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background-color: rgba(97, 218, 251, 0.05);
+  border-radius: 8px;
+  border-left: 4px solid #61dafb;
+}
+
+.education-item h3,
+.experience-item h3 {
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.institution,
+.company {
+  color: #61dafb;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.date {
+  color: #a8b2d1;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.experience-item ul {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+
+.experience-item li {
+  color: #a8b2d1;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    padding: 2rem 1rem;
+  }
+
+  .about-container h1 {
+    font-size: 2rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
